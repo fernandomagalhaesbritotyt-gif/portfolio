@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Portfolio | Fernando</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            Fernando Magalhães
+        </div>
+
+        <nav class="nav">
+            <a href="#inicio">Início</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-text">
+            <h1>
+                <span class="hero-ola">Olá sou o</span>
+                <em>Fernando<br>Magalhães</em>
+                Desenvolvedor <br> Fullstack
+            </h1>
+
+            <p class="hero-sub">
+                Desenvolvimento Full Stack focado em evolução constante.
+                Experiência com Python e aprendizado contínuo em HTML, CSS e JavaScript,
+                criando soluções funcionais e explorando novas tecnologias.
+            </p>
+
+            <div class="hero-actions">
+                <a href="https://www.linkedin.com/in/fernando-brito-2b0715237" target="_blank" class="btn-primary">
+                    LinkedIn
+                </a>
+
+                <a href="/Curriculo/curriculo-fernando.pdf" download class="btn-ghost">
+                    Baixar Currículo
+                </a>
+            </div>
+
+            <div class="hero-scroll">
+                <div class="hero-scroll-line"></div>
+                Rolar
+            </div>
+        </div>
+
+        <div class="intro-foto">
+            <img src="img/minha-foto.jpg" alt="Foto de Fernando Magalhães">
+        </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="value-props">
+        <h2>
+            <span class="destaque">Minhas</span> Habilidades
+        </h2>
+
+        <div class="habilidades-container">
+
+            <div class="caixa-grande">
+                <h3>Front-end</h3>
+
+                <div class="caixas-pequenas">
+                    <div class="caixa-pequena">
+                        <img src="img/html-font.png" alt="HTML">
+                        <span>HTML</span>
+                    </div>
+
+                    <div class="caixa-pequena">
+                        <img src="img/css-font.png" alt="CSS">
+                        <span>CSS</span>
+                    </div>
+
+                    <div class="caixa-pequena">
+                        <img src="img/javascript-font.png" alt="JavaScript">
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="caixa-grande">
+                <h3>Back-end</h3>
+
+                <div class="caixas-pequenas">
+                    <div class="caixa-pequena">
+                        <img src="img/python-logo.png" alt="Python">
+                        <span>Python</span>
+                    </div>
+
+                    <div class="caixa-pequena">
+                        <img src="img/golang-img.webp" alt="PHP">
+                        <span>Golang</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="caixa-grande">
+                <h3>Banco de Dados</h3>
+
+                <div class="caixas-pequenas">
+                    <div class="caixa-pequena">
+                        <img src="img/mysql-ferra.png" alt="MySQL">
+                        <span>MySQL</span>
+                    </div>
+
+                    <div class="caixa-pequena">
+                        <img src="img/sqlite-ferra.png" alt="SQLite">
+                        <span>SQLite</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="caixa-grande">
+                <h3>Ferramentas</h3>
+
+                <div class="caixas-pequenas">
+                    <div class="caixa-pequena">
+                        <img src="img/giyhub-banco.png" alt="GitHub">
+                        <span>GitHub</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos">
+        <h2>
+            <span class="destaque">Meus</span> Projetos
+        </h2>
+
+        <!-- FILTROS -->
+        <div class="filtros">
+            <button class="filtro-btn active" data-filter="todos">TODOS</button>
+            <button class="filtro-btn" data-filter="html">HTML e CSS</button>
+            <button class="filtro-btn" data-filter="python">PYTHON</button>
+            <button class="filtro-btn" data-filter="golang">GOLANG</button>
+        </div>
+
+        <!-- CARDS -->
+        <div class="projetos-container">
+
+            <div class="card-projeto" data-category="python">
+                <img src="img/chatbot.png" loading="lazy" alt="Projeto Chatbot IA">
+                <h3>Criação de chatbot com IA em tempo real</h3>
+                <p>
+                    Projeto de chatbot inteligente desenvolvido em Python com integração de IA em tempo real. O sistema
+                    interpreta mensagens, responde automaticamente e simula conversas dinâmicas utilizando APIs e
+                    processamento de texto..</p>
+
+                <div class="botoes-projeto">
+                    <a href="#" target="_blank">Ver Projeto</a>
+                    <a href="https://github.com/" target="_blank">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card-projeto" data-category="python">
+                <img src="img/banco_dados.png" loading="lazy" alt="Projeto Chatbot IA">
+                <h3>Analisando Dados com Python</h3>
+                <p>
+                    Projeto de análise de dados utilizando Python, Pandas e Matplotlib. Inclui limpeza, organização e
+                    visualização de dados para gerar insights e auxiliar na tomada de decisões através da análise de
+                    informações.
+
+                </p>
+
+                <div class="botoes-projeto">
+                    <a href="#" target="_blank">Ver Projeto</a>
+                    <a href="https://github.com/" target="_blank">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card-projeto" data-category="python">
+                <img src="img/automacao.png" loading="lazy" alt="Projeto Chatbot IA">
+                <h3>Automações de Tarefas e Bots</h3>
+                <p>
+                    Projeto em Python focado em automação de tarefas repetitivas e criação de bots para aumentar
+                    produtividade. Utiliza bibliotecas como PyAutoGUI e Pandas para automatizar processos, manipular
+                    arquivos e executar tarefas automaticamente.
+                </p>
+
+                <div class="botoes-projeto">
+                    <a href="#" target="_blank">Ver Projeto</a>
+                    <a href="https://github.com/" target="_blank">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card-projeto" data-category="python">
+                <img src="img/machine_learning.png" loading="lazy" alt="Projeto Chatbot IA">
+                <h3>Projeto de Previsão com Machine Learning</h3>
+                <p>
+                    Projeto de Machine Learning desenvolvido em Python para criação de modelos preditivos. Utiliza
+                    Pandas e Scikit-Learn para preparação de dados, treinamento de modelos e geração de previsões
+                    inteligentes.
+                </p>
+
+                <div class="botoes-projeto">
+                    <a href="#" target="_blank">Ver Projeto</a>
+                    <a href="https://github.com/" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contato">
+        <h2>
+            <span class="destaque">Contato</span>
+        </h2>
+
+        <div class="contato-container">
+
+            <!-- LADO ESQUERDO -->
+            <div class="contato-info">
+
+                <div class="contato-card">
+                    <h3>Email</h3>
+                    <p>
+                        <a href="mailto:fernandomagalhaesbritotyt@gmail.com">fernandomagalhaesbritotyt@gmail.com</a>
+                    </p>
+
+                </div>
+
+                <div class="contato-card">
+                    <h3>LinkedIn</h3>
+                    <p>
+                        <a href="https://www.linkedin.com/in/fernando-brito-2b0715237" target="_blank">
+                            Meu Perfil Profissional
+                        </a>
+                    </p>
+                </div>
+
+                <div class="contato-card">
+                    <h3>WhatsApp</h3>
+                    <p>
+                        <a href="https://wa.me/5511912842456" target="_blank">
+                            Falar no WhatsApp
+                        </a>
+                    </p>
+                </div>
+
+                <div class="contato-card">
+                    <h3>Localização</h3>
+                    <p>São Paulo - Brasil</p>
+                </div>
+
+            </div>
+
+            <!-- LADO DIREITO -->
+            <div class="contato-form">
+                <h3>Envie uma Mensagem</h3>
+
+                <form id="form-contato">
+                    <input type="text" id="nome" placeholder="Seu nome.." required>
+                    <input type="email" id="email" placeholder="Seu email.." required>
+                    <textarea id="mensagem" placeholder="Sua mensagem.." required></textarea>
+
+                    <button type="submit">Enviar mensagem</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top-line"></div>
+
+        <div class="footer-container">
+
+            <h2 class="footer-logo">Fernando Magalhães</h2>
+
+            <p class="footer-desc">
+                Desenvolvedor Fullstack focado em criar soluções modernas e funcionais.
+            </p>
+
+            <div class="footer-links">
+                <a href="#habilidades">Habilidades</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/fernando-brito-2b0715237" target="_blank">LinkedIn</a>
+                <a href="https://github.com/" target="_blank">GitHub</a>
+                <a href="https://wa.me/5511912842456" target="_blank">WhatsApp</a>
+            </div>
+
+            <button id="btn-topo">↑ Voltar ao topo</button>
+
+            <p class="footer-copy">
+                © 2026 Fernando Magalhães. Todos os direitos reservados.
+            </p>
+
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
