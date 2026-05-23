@@ -4,288 +4,352 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-
     <title>Portfolio | Fernando</title>
 </head>
 
 <body>
+
+    <!-- ===================================================
+         HEADER — Barra de navegação fixa no topo
+    =================================================== -->
     <header class="header">
-        <div class="logo">
-            Fernando Magalhães
+
+        <!-- Logo com o nome -->
+        <div class="logo">Fernando Magalhães</div>
+
+        <!-- Botão hamburguer para mobile -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Menu de navegação com data-pt e data-en para tradução -->
+        <nav class="nav" id="nav">
+            <a href="#inicio"      data-pt="Início"      data-en="Home">Início</a>
+            <a href="#habilidades" data-pt="Habilidades"  data-en="Skills">Habilidades</a>
+            <a href="#projetos"    data-pt="Projetos"     data-en="Projects">Projetos</a>
+            <a href="#contato"     data-pt="Contato"      data-en="Contact">Contato</a>
+        </nav>
+
+        <!-- Controles do header: idioma e tema -->
+        <div class="header-controls">
+
+            <!-- Botão de alternar idioma PT / EN -->
+            <button id="lang-toggle" title="Change language">PT</button>
+
+            <!-- Botão de alternar tema claro/escuro -->
+            <button id="theme-toggle" title="Alternar tema">🌙</button>
+
         </div>
 
-        <nav class="nav">
-            <a href="#inicio">Início</a>
-            <a href="#habilidades">Habilidades</a>
-            <a href="#projetos">Projetos</a>
-            <a href="#contato">Contato</a>
-        </nav>
     </header>
 
-    <!-- HERO -->
+
+    <!-- ===================================================
+         HERO — Seção principal de apresentação
+    =================================================== -->
     <section class="hero" id="inicio">
+
         <div class="hero-text">
+
+            <!-- Título — hero-ola mantém o estilo original (dentro do h1) -->
             <h1>
-                <span class="hero-ola">Olá sou o</span>
+                <span class="hero-ola" data-pt="Olá sou o" data-en="Hi, I'm">Olá sou o</span>
                 <em>Fernando<br>Magalhães</em>
-                Desenvolvedor <br> Fullstack
+                <span data-pt="Desenvolvedor" data-en="Fullstack">Desenvolvedor</span> <br>
+                <span data-pt="Fullstack" data-en="Developer">Fullstack</span>
             </h1>
 
-            <p class="hero-sub">
+            <p class="hero-sub"
+               data-pt="Desenvolvimento Full Stack focado em evolução constante. Experiência com Python e aprendizado contínuo em HTML, CSS e JavaScript, criando soluções funcionais e explorando novas tecnologias."
+               data-en="Full Stack development focused on constant growth. Experience with Python and continuous learning in HTML, CSS and JavaScript, building functional solutions and exploring new technologies.">
                 Desenvolvimento Full Stack focado em evolução constante.
                 Experiência com Python e aprendizado contínuo em HTML, CSS e JavaScript,
                 criando soluções funcionais e explorando novas tecnologias.
             </p>
 
             <div class="hero-actions">
-                <a href="https://www.linkedin.com/in/fernando-brito-2b0715237" target="_blank" class="btn-primary">
-                    LinkedIn
+
+                <a href="https://www.linkedin.com/in/fernando-brito-2b0715237" target="_blank" class="social-btn" aria-label="LinkedIn">
+                    <img src="img/icone_link.png" alt="LinkedIn" class="social-icon">
+                </a>
+
+                <a href="https://github.com/seuusuario" target="_blank" class="social-btn" aria-label="GitHub">
+                    <img src="img/github-icon.webp" alt="GitHub" class="social-icon">
                 </a>
 
                 <a href="/Curriculo/curriculo-fernando.pdf" download class="btn-ghost">
-                    Baixar Currículo
+                    <img src="img/arrow-to-bottom.svg" alt="" class="btn-ghost-icon">
+                    <span data-pt="Baixar Currículo" data-en="Download CV">Baixar Currículo</span>
                 </a>
+
             </div>
 
             <div class="hero-scroll">
                 <div class="hero-scroll-line"></div>
-                Rolar
+                <span data-pt="Rolar" data-en="Scroll">Rolar</span>
             </div>
+
         </div>
 
         <div class="intro-foto">
             <img src="img/minha-foto.jpg" alt="Foto de Fernando Magalhães">
         </div>
+
     </section>
 
-    <!-- HABILIDADES -->
+
+    <!-- ===================================================
+         HABILIDADES
+    =================================================== -->
     <section id="habilidades" class="value-props">
+
         <h2>
-            <span class="destaque">Minhas</span> Habilidades
+            <span class="destaque" data-pt="Minhas" data-en="My">Minhas</span>
+            <span data-pt="Habilidades" data-en="Skills">Habilidades</span>
         </h2>
 
         <div class="habilidades-container">
 
             <div class="caixa-grande">
-                <h3>Front-end</h3>
-
+                <h3 data-pt="Front-end" data-en="Front-end">Front-end</h3>
                 <div class="caixas-pequenas">
-                    <div class="caixa-pequena">
-                        <img src="img/html-font.png" alt="HTML">
-                        <span>HTML</span>
-                    </div>
-
-                    <div class="caixa-pequena">
-                        <img src="img/css-font.png" alt="CSS">
-                        <span>CSS</span>
-                    </div>
-
-                    <div class="caixa-pequena">
-                        <img src="img/javascript-font.png" alt="JavaScript">
-                        <span>JavaScript</span>
-                    </div>
+                    <div class="caixa-pequena"><img src="img/html-font.png" alt="HTML"><span>HTML</span></div>
+                    <div class="caixa-pequena"><img src="img/css-font.png" alt="CSS"><span>CSS</span></div>
+                    <div class="caixa-pequena"><img src="img/javascript-font.png" alt="JavaScript"><span>JavaScript</span></div>
                 </div>
             </div>
 
             <div class="caixa-grande">
-                <h3>Back-end</h3>
-
+                <h3 data-pt="Back-end" data-en="Back-end">Back-end</h3>
                 <div class="caixas-pequenas">
-                    <div class="caixa-pequena">
-                        <img src="img/python-logo.png" alt="Python">
-                        <span>Python</span>
-                    </div>
-
-                    <div class="caixa-pequena">
-                        <img src="img/golang-img.webp" alt="PHP">
-                        <span>Golang</span>
-                    </div>
+                    <div class="caixa-pequena"><img src="img/python-logo.png" alt="Python"><span>Python</span></div>
+                    <div class="caixa-pequena"><img src="img/golang-img.webp" alt="Golang"><span>Golang</span></div>
                 </div>
             </div>
 
             <div class="caixa-grande">
-                <h3>Banco de Dados</h3>
-
+                <h3 data-pt="Banco de Dados" data-en="Database">Banco de Dados</h3>
                 <div class="caixas-pequenas">
-                    <div class="caixa-pequena">
-                        <img src="img/mysql-ferra.png" alt="MySQL">
-                        <span>MySQL</span>
-                    </div>
-
-                    <div class="caixa-pequena">
-                        <img src="img/sqlite-ferra.png" alt="SQLite">
-                        <span>SQLite</span>
-                    </div>
+                    <div class="caixa-pequena"><img src="img/mysql-ferra.png" alt="MySQL"><span>MySQL</span></div>
+                    <div class="caixa-pequena"><img src="img/sqlite-ferra.png" alt="SQLite"><span>SQLite</span></div>
                 </div>
             </div>
 
             <div class="caixa-grande">
-                <h3>Ferramentas</h3>
-
+                <h3 data-pt="Ferramentas" data-en="Tools">Ferramentas</h3>
                 <div class="caixas-pequenas">
-                    <div class="caixa-pequena">
-                        <img src="img/giyhub-banco.png" alt="GitHub">
-                        <span>GitHub</span>
-                    </div>
+                    <div class="caixa-pequena"><img src="img/giyhub-banco.png" alt="GitHub"><span>GitHub</span></div>
                 </div>
             </div>
 
         </div>
     </section>
 
-    <!-- PROJETOS -->
+
+    <!-- ===================================================
+         PROJETOS
+    =================================================== -->
     <section id="projetos">
+
         <h2>
-            <span class="destaque">Meus</span> Projetos
+            <span class="destaque" data-pt="Meus" data-en="My">Meus</span>
+            <span data-pt="Projetos" data-en="Projects">Projetos</span>
         </h2>
 
-        <!-- FILTROS -->
         <div class="filtros">
-            <button class="filtro-btn active" data-filter="todos">TODOS</button>
-            <button class="filtro-btn" data-filter="html">HTML e CSS</button>
-            <button class="filtro-btn" data-filter="python">PYTHON</button>
-            <button class="filtro-btn" data-filter="golang">GOLANG</button>
+            <button class="filtro-btn active" data-filter="todos" data-pt="TODOS" data-en="ALL">TODOS</button>
+            <button class="filtro-btn" data-filter="html"   data-pt="HTML e CSS" data-en="HTML & CSS">HTML e CSS</button>
+            <button class="filtro-btn" data-filter="python" data-pt="PYTHON"     data-en="PYTHON">PYTHON</button>
+            <button class="filtro-btn" data-filter="golang" data-pt="GOLANG"     data-en="GOLANG">GOLANG</button>
         </div>
 
-        <!-- CARDS -->
         <div class="projetos-container">
 
+            <!-- Projeto 1 -->
             <div class="card-projeto" data-category="python">
-                <img src="img/chatbot.png" loading="lazy" alt="Projeto Chatbot IA">
-                <h3>Criação de chatbot com IA em tempo real</h3>
-                <p>
-                    Projeto de chatbot inteligente desenvolvido em Python com integração de IA em tempo real. O sistema
-                    interpreta mensagens, responde automaticamente e simula conversas dinâmicas utilizando APIs e
-                    processamento de texto..</p>
-
-                <div class="botoes-projeto">
-                    <a href="https://github.com/fernandomagalhaesbritotyt-gif/Cria-o-de-Chatbot-com-IA-em-Tempo-Real" target="_blank">Ver Projeto</a>
-                    <a href="https://github.com/fernandomagalhaesbritotyt-gif/Cria-o-de-Chatbot-com-IA-em-Tempo-Real" target="_blank">GitHub</a>
+                <div class="card-img-wrap">
+                    <img src="img/chatbot.jpg" loading="lazy" alt="Chatbot IA">
+                </div>
+                <div class="card-body">
+                    <h3 data-pt="Criação de chatbot com IA em tempo real" data-en="AI Chatbot in Real Time">Criação de chatbot com IA em tempo real</h3>
+                    <p data-pt="Chatbot inteligente em Python com integração de IA em tempo real. Interpreta mensagens, responde automaticamente e simula conversas dinâmicas via APIs."
+                       data-en="Intelligent chatbot in Python with real-time AI integration. Interprets messages, responds automatically and simulates dynamic conversations via APIs.">
+                       Chatbot inteligente em Python com integração de IA em tempo real. Interpreta mensagens, responde automaticamente e simula conversas dinâmicas via APIs.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">API</span>
+                        <span class="tag">IA</span>
+                    </div>
+                    <div class="botoes-projeto">
+                        <a href="https://github.com/fernandomagalhaesbritotyt-gif/Cria-o-de-Chatbot-com-IA-em-Tempo-Real" target="_blank" data-pt="Ver Projeto" data-en="View Project">Ver Projeto</a>
+                        <a href="https://github.com/fernandomagalhaesbritotyt-gif/Cria-o-de-Chatbot-com-IA-em-Tempo-Real" target="_blank">GitHub</a>
+                    </div>
                 </div>
             </div>
 
+            <!-- Projeto 2 -->
             <div class="card-projeto" data-category="python">
-                <img src="img/banco_dados.png" loading="lazy" alt="Projeto Chatbot IA">
-                <h3>Analisando Dados com Python</h3>
-                <p>
-                    Projeto de análise de dados utilizando Python, Pandas e Matplotlib. Inclui limpeza, organização e
-                    visualização de dados para gerar insights e auxiliar na tomada de decisões através da análise de
-                    informações.
-                </p>
-
-                <div class="botoes-projeto">
-                    <a href="https://github.com/fernandomagalhaesbritotyt-gif/Analisando-Dados" target="_blank">Ver Projeto</a>
-                    <a href="https://github.com/fernandomagalhaesbritotyt-gif/Analisando-Dados" target="_blank">GitHub</a>
+                <div class="card-img-wrap">
+                    <img src="img/data-analysis.jpg" loading="lazy" alt="Análise de Dados">
+                </div>
+                <div class="card-body">
+                    <h3 data-pt="Analisando Dados com Python" data-en="Data Analysis with Python">Analisando Dados com Python</h3>
+                    <p data-pt="Análise de dados com Python, Pandas e Matplotlib. Limpeza, organização e visualização de dados para gerar insights e auxiliar decisões."
+                       data-en="Data analysis using Python, Pandas and Matplotlib. Includes data cleaning, organization and visualization to generate insights and support decisions.">
+                       Análise de dados com Python, Pandas e Matplotlib. Limpeza, organização e visualização de dados para gerar insights e auxiliar decisões.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Pandas</span>
+                        <span class="tag">Matplotlib</span>
+                    </div>
+                    <div class="botoes-projeto">
+                        <a href="https://github.com/fernandomagalhaesbritotyt-gif/Analisando-Dados" target="_blank" data-pt="Ver Projeto" data-en="View Project">Ver Projeto</a>
+                        <a href="https://github.com/fernandomagalhaesbritotyt-gif/Analisando-Dados" target="_blank">GitHub</a>
+                    </div>
                 </div>
             </div>
 
+            <!-- Projeto 3 -->
             <div class="card-projeto" data-category="python">
-                <img src="img/automacao.png" loading="lazy" alt="Projeto Chatbot IA">
-                <h3>Automações de Tarefas e Bots</h3>
-                <p>
-                    Projeto em Python focado em automação de tarefas repetitivas e criação de bots para aumentar
-                    produtividade. Utiliza bibliotecas como PyAutoGUI e Pandas para automatizar processos, manipular
-                    arquivos e executar tarefas automaticamente.
-                </p>
-
-                <div class="botoes-projeto">
-                    <a href="https://github.com/fernandomagalhaesbritotyt-gif/Automa-o-de-Tarefas-Bot" target="_blank">Ver Projeto</a>
-                    <a href="https://github.com/fernandomagalhaesbritotyt-gif/Automa-o-de-Tarefas-Bot" target="_blank">GitHub</a>
+                <div class="card-img-wrap">
+                    <img src="img/automation-bots.jpg" loading="lazy" alt="Automações e Bots">
+                </div>
+                <div class="card-body">
+                    <h3 data-pt="Automações de Tarefas e Bots" data-en="Task Automation & Bots">Automações de Tarefas e Bots</h3>
+                    <p data-pt="Automação de tarefas repetitivas e criação de bots com PyAutoGUI e Pandas para aumentar produtividade e executar processos automaticamente."
+                       data-en="Automation of repetitive tasks and bot creation using PyAutoGUI and Pandas to boost productivity and run processes automatically.">
+                       Automação de tarefas repetitivas e criação de bots com PyAutoGUI e Pandas para aumentar produtividade e executar processos automaticamente.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">PyAutoGUI</span>
+                        <span class="tag">Pandas</span>
+                    </div>
+                    <div class="botoes-projeto">
+                        <a href="https://github.com/fernandomagalhaesbritotyt-gif/Automa-o-de-Tarefas-Bot" target="_blank" data-pt="Ver Projeto" data-en="View Project">Ver Projeto</a>
+                        <a href="https://github.com/fernandomagalhaesbritotyt-gif/Automa-o-de-Tarefas-Bot" target="_blank">GitHub</a>
+                    </div>
                 </div>
             </div>
 
+            <!-- Projeto 4 -->
             <div class="card-projeto" data-category="python">
-                <img src="img/machine_learning.png" loading="lazy" alt="Projeto Chatbot IA">
-                <h3>Projeto de Previsão com Machine Learning</h3>
-                <p>
-                    Projeto de Machine Learning desenvolvido em Python para criação de modelos preditivos. Utiliza
-                    Pandas e Scikit-Learn para preparação de dados, treinamento de modelos e geração de previsões
-                    inteligentes.
-                </p>
-
-                <div class="botoes-projeto">
-                    <a href="https://github.com/fernandomagalhaesbritotyt-gif/Projeto-de-Previs-o-com-Machine-Learning" target="_blank">Ver Projeto</a>
-                    <a href="https://github.com/fernandomagalhaesbritotyt-gif/Projeto-de-Previs-o-com-Machine-Learning" target="_blank">GitHub</a>
+                <div class="card-img-wrap">
+                    <img src="img/machine-learning.jpg" loading="lazy" alt="Machine Learning">
+                </div>
+                <div class="card-body">
+                    <h3 data-pt="Projeto de Previsão com Machine Learning" data-en="Prediction Project with Machine Learning">Projeto de Previsão com Machine Learning</h3>
+                    <p data-pt="Modelos preditivos em Python com Pandas e Scikit-Learn para preparação de dados, treinamento e geração de previsões inteligentes."
+                       data-en="Predictive models in Python using Pandas and Scikit-Learn for data preparation, model training and intelligent forecasting.">
+                       Modelos preditivos em Python com Pandas e Scikit-Learn para preparação de dados, treinamento e geração de previsões inteligentes.
+                    </p>
+                    <div class="card-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Scikit-Learn</span>
+                        <span class="tag">ML</span>
+                    </div>
+                    <div class="botoes-projeto">
+                        <a href="https://github.com/fernandomagalhaesbritotyt-gif/Projeto-de-Previs-o-com-Machine-Learning" target="_blank" data-pt="Ver Projeto" data-en="View Project">Ver Projeto</a>
+                        <a href="https://github.com/fernandomagalhaesbritotyt-gif/Projeto-de-Previs-o-com-Machine-Learning" target="_blank">GitHub</a>
+                    </div>
                 </div>
             </div>
+
         </div>
     </section>
 
+
+    <!-- ===================================================
+         CONTATO
+    =================================================== -->
     <section id="contato" class="contato">
-        <h2>
-            <span class="destaque">Contato</span>
-        </h2>
+
+        <h2><span class="destaque" data-pt="Contato" data-en="Contact">Contato</span></h2>
+
+        <!-- Frase de destaque abaixo do título -->
+        <div class="contato-intro">
+            <p class="contato-headline">
+                <span data-pt="Vamos criar algo" data-en="Let's build something">Vamos criar algo</span>
+                <span class="contato-headline-destaque" data-pt="incrível juntos" data-en="amazing together">incrível juntos</span>
+            </p>
+            <p class="contato-sub"
+               data-pt="Estou disponível para novos projetos, freelas e oportunidades."
+               data-en="I'm available for new projects, freelance work and opportunities.">
+               Estou disponível para novos projetos, freelas e oportunidades.
+            </p>
+        </div>
 
         <div class="contato-container">
 
-            <!-- LADO ESQUERDO -->
             <div class="contato-info">
 
                 <div class="contato-card">
                     <h3>Email</h3>
-                    <p>
-                        <a href="mailto:fernandomagalhaesbritotyt@gmail.com">fernandomagalhaesbritotyt@gmail.com</a>
-                    </p>
-
+                    <p><a href="mailto:fernandomagalhaesbritotyt@gmail.com">fernandomagalhaesbritotyt@gmail.com</a></p>
                 </div>
 
                 <div class="contato-card">
                     <h3>LinkedIn</h3>
-                    <p>
-                        <a href="https://www.linkedin.com/in/fernando-brito-2b0715237" target="_blank">
-                            Meu Perfil Profissional
-                        </a>
-                    </p>
+                    <p><a href="https://www.linkedin.com/in/fernando-brito-2b0715237" target="_blank"
+                          data-pt="Meu Perfil Profissional" data-en="My Professional Profile">Meu Perfil Profissional</a></p>
                 </div>
 
                 <div class="contato-card">
                     <h3>WhatsApp</h3>
-                    <p>
-                        <a href="https://wa.me/5511912842456" target="_blank">
-                            Falar no WhatsApp
-                        </a>
-                    </p>
+                    <p><a href="https://wa.me/5511912842456" target="_blank"
+                          data-pt="Falar no WhatsApp" data-en="Chat on WhatsApp">Falar no WhatsApp</a></p>
                 </div>
 
                 <div class="contato-card">
-                    <h3>Localização</h3>
-                    <p>São Paulo - Brasil</p>
+                    <h3 data-pt="Localização" data-en="Location">Localização</h3>
+                    <p data-pt="São Paulo - Brasil" data-en="São Paulo - Brazil">São Paulo - Brasil</p>
                 </div>
 
             </div>
 
-            <!-- LADO DIREITO -->
             <div class="contato-form">
-                <h3>Envie uma Mensagem</h3>
-
+                <h3 data-pt="Envie uma Mensagem" data-en="Send a Message">Envie uma Mensagem</h3>
                 <form id="form-contato">
-                    <input type="text" id="nome" placeholder="Seu nome.." required>
-                    <input type="email" id="email" placeholder="Seu email.." required>
-                    <textarea id="mensagem" placeholder="Sua mensagem.." required></textarea>
-
-                    <button type="submit">Enviar mensagem</button>
+                    <input type="text"  id="nome"     data-pt-placeholder="Seu nome.."     data-en-placeholder="Your name.."    placeholder="Seu nome.."    required>
+                    <input type="email" id="email"    data-pt-placeholder="Seu email.."    data-en-placeholder="Your email.."   placeholder="Seu email.."   required>
+                    <textarea           id="mensagem" data-pt-placeholder="Sua mensagem.." data-en-placeholder="Your message.." placeholder="Sua mensagem.." required></textarea>
+                    <button type="submit" data-pt="Enviar mensagem" data-en="Send message">Enviar mensagem</button>
                 </form>
             </div>
 
         </div>
     </section>
 
+
+    <!-- ===================================================
+         FOOTER
+    =================================================== -->
     <footer class="footer">
+
         <div class="footer-top-line"></div>
 
         <div class="footer-container">
 
             <h2 class="footer-logo">Fernando Magalhães</h2>
 
-            <p class="footer-desc">
-                Desenvolvedor Fullstack focado em criar soluções modernas e funcionais.
+            <p class="footer-desc"
+               data-pt="Desenvolvedor Fullstack focado em criar soluções modernas e funcionais."
+               data-en="Fullstack Developer focused on building modern and functional solutions.">
+               Desenvolvedor Fullstack focado em criar soluções modernas e funcionais.
             </p>
 
             <div class="footer-links">
-                <a href="#habilidades">Habilidades</a>
-                <a href="#projetos">Projetos</a>
-                <a href="#contato">Contato</a>
+                <a href="#habilidades" data-pt="Habilidades" data-en="Skills">Habilidades</a>
+                <a href="#projetos"    data-pt="Projetos"    data-en="Projects">Projetos</a>
+                <a href="#contato"     data-pt="Contato"     data-en="Contact">Contato</a>
             </div>
 
             <div class="footer-social">
@@ -294,15 +358,18 @@
                 <a href="https://wa.me/5511912842456" target="_blank">WhatsApp</a>
             </div>
 
-            <button id="btn-topo">↑ Voltar ao topo</button>
+            <button id="btn-topo" data-pt="↑ Voltar ao topo" data-en="↑ Back to top">↑ Voltar ao topo</button>
 
-            <p class="footer-copy">
-                © 2026 Fernando Magalhães. Todos os direitos reservados.
+            <p class="footer-copy"
+               data-pt="© 2026 Fernando Magalhães. Todos os direitos reservados."
+               data-en="© 2026 Fernando Magalhães. All rights reserved.">
+               © 2026 Fernando Magalhães. Todos os direitos reservados.
             </p>
 
         </div>
     </footer>
-    <script src="script.js"></script>
-</body>
 
+    <script src="script.js"></script>
+
+</body>
 </html>
